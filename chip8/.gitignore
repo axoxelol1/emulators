@@ -1,0 +1,18 @@
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+install_manifest.txt
+cmake_install.cmake
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Ll]ib/
+.cmake/
+.cache
+
+vendored/
+roms/
+

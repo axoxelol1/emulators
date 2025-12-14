@@ -1,0 +1,11 @@
+CompileFlags:
+  Add:
+    - "-pedantic-errors"
+    - "-ggdb"
+    - "-Wall"
+    - "-Wextra"
+    - "-Weffc++"
+    - "-Wconversion"
+    - "-Wsign-conversion"
+    - "-Werror"
+    - "-std=c++23"
