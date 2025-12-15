@@ -1,5 +1,4 @@
-#ifndef RANDOM_MT_H
-#define RANDOM_MT_H
+#pragma once
 
 #include <chrono>
 #include <random>
@@ -38,5 +37,3 @@ R get(S min, T max) {
   return get<R>(static_cast<R>(min), static_cast<R>(max));
 }
 } // namespace Random
-
-#endif
